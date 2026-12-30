@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SafeAsset — Physical Monitoring &amp; Digital Records for Your Plots &amp; Flats</title>
-  <meta name="description" content="Trusted 6-month physical inspections, timestamped photo reports, encroachment alerts, and rental tracking for NRIs and absentee property owners in India." />
+  <title>SafeAsset — 6-Month Physical Checks &amp; Digital Records for Your Plots &amp; Flats</title>
+  <meta name="description" content="Trusted 6-month physical inspections, geo-tagged photo & video reports, encroachment alerts, and rental tracking for NRIs and absentee property owners in India." />
 
   <!-- Google Font: Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -44,17 +44,8 @@
 </head>
 <body class="bg-white text-slate-800 font-sans antialiased selection:bg-emerald-100 selection:text-emerald-900">
 
-  <!-- =========================================================================
-       QUICK EDIT CONFIGURATION (Change these values in the <script> at the bottom)
-       - brandName:      "SafeAsset"
-       - whatsappNumber: "919876543210" (Country code + 10-digit number, no + or spaces)
-       - contactEmail:   "hello@safeasset.in"
-       - phoneDisplay:   "+91 98765 43210"
-       - serviceArea:    "Hyderabad & Surrounding Districts, TS"
-       ========================================================================= -->
-
-  <!-- ==================== 1. NAVIGATION BAR ==================== -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+  <!-- ==================== 1. STICKY RESPONSIVE NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 md:h-20">
         <!-- Brand Logo -->
@@ -70,20 +61,24 @@
           </div>
         </a>
 
-        <!-- Desktop Navigation -->
-        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600" aria-label="Main navigation">
-          <a href="#home" class="hover:text-navy-900 transition-colors">Home</a>
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium text-slate-600" aria-label="Main navigation">
           <a href="#services" class="hover:text-navy-900 transition-colors">Services</a>
           <a href="#how-it-works" class="hover:text-navy-900 transition-colors">How It Works</a>
           <a href="#sample-report" class="hover:text-navy-900 transition-colors">Sample Report</a>
+          <a href="#plans" class="hover:text-navy-900 transition-colors">Plans</a>
           <a href="#faq" class="hover:text-navy-900 transition-colors">FAQ</a>
-          <a href="#contact" class="hover:text-navy-900 transition-colors">Contact</a>
         </nav>
 
-        <!-- Desktop CTA + Mobile Menu Toggle -->
+        <!-- Direct WhatsApp CTA + Mobile Toggle -->
         <div class="flex items-center gap-3">
-          <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-navy-900 hover:bg-navy-800 shadow-sm transition-all">
-            Book Consultation
+          <a data-wa-msg="Hi SafeAsset, I would like to schedule a free consultation about property monitoring."
+             href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+             class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition-all">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 012.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.07-.11-.22-.18-.47-.3z" />
+            </svg>
+            WhatsApp Us
           </a>
           <button id="mobileMenuBtn" type="button" class="md:hidden p-2.5 rounded-xl text-slate-600 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-500" aria-label="Toggle menu" aria-expanded="false">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -97,123 +92,122 @@
 
     <!-- Mobile Navigation Drawer -->
     <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-2 shadow-lg">
-      <a href="#home" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Home</a>
       <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Services</a>
       <a href="#how-it-works" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">How It Works</a>
       <a href="#sample-report" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Sample Report</a>
+      <a href="#plans" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Plans</a>
       <a href="#faq" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">FAQ</a>
       <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-700 hover:bg-slate-50">Contact</a>
-      <a href="#contact" class="mobile-nav-link block w-full text-center mt-2 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-navy-900 hover:bg-navy-800">
-        Book Free Consultation
+      <a data-wa-msg="Hi SafeAsset, I would like to schedule a free consultation about property monitoring."
+         href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+         class="mobile-nav-link block w-full text-center mt-2 px-4 py-3 rounded-xl text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700">
+        Free Consultation on WhatsApp
       </a>
     </div>
   </header>
 
-  <!-- ==================== 2. HERO SECTION ==================== -->
-  <section id="home" class="relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-white pt-14 pb-16 md:pt-24 md:pb-24">
-    <!-- Subtle decorative grid background -->
+  <!-- ==================== 2. HIGH-CONVERTING HERO SECTION ==================== -->
+  <section id="home" class="relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-white pt-12 pb-16 md:pt-20 md:pb-24">
     <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:28px_28px] opacity-30"></div>
 
     <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
-        <!-- Left Content -->
+        <!-- Left Copy -->
         <div class="lg:col-span-7 text-center lg:text-left">
           <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200/80 text-emerald-800 text-xs sm:text-sm font-semibold mb-6">
             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-            Built for NRIs &amp; Absentee Property Owners in India
+            Trusted by NRIs &amp; Absentee Owners in <span data-area>Hyderabad &amp; Telangana</span>
           </div>
 
           <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-900 tracking-tight leading-[1.15]">
-            <span data-brand>SafeAsset</span> — Physical Monitoring &amp; Digital Records for Your
-            <span class="text-emerald-700">Plots &amp; Flats</span>
+            <span data-brand>SafeAsset</span> — <span class="text-emerald-700" data-tagline>6-Month Physical Checks &amp; Digital Records for Your Plots &amp; Flats</span>
           </h1>
 
           <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0">
-            Don't wait 5 or 10 years to discover boundary changes, illegal occupation, or missing rental records. We conduct
-            <strong class="text-navy-900 font-semibold">physical inspections every 6 months</strong>, archive timestamped photos &amp; videos, alert you early to encroachments, and keep tenant &amp; rent logs organized online.
+            Don't wait 5 or 10 years to discover shifted boundaries, unauthorized occupation, or missing tenant logs. We visit your property on the ground every 6 months, archive geo-tagged photos &amp; walkthrough videos, and keep your rental records neatly organized.
           </p>
 
-          <!-- CTA Buttons -->
+          <!-- Primary & Secondary CTAs -->
           <div class="mt-8 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5">
-            <a href="#services" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-base font-semibold text-white bg-navy-900 hover:bg-navy-800 shadow-md shadow-navy-900/15 transition-all">
-              Explore Services
+            <a data-wa-msg="Hi SafeAsset, I would like a free consultation regarding monitoring my property."
+               href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-base font-semibold text-white bg-emerald-600 hover:bg-emerald-700 shadow-md shadow-emerald-600/20 transition-all">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 012.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.07-.11-.22-.18-.47-.3z" />
+              </svg>
+              Free Consultation via WhatsApp
+            </a>
+            <a href="#sample-report"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-base font-semibold text-navy-900 bg-white hover:bg-slate-50 border border-slate-300 shadow-sm transition-all">
+              View Sample Report
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
               </svg>
             </a>
-            <a data-whatsapp-link href="https://wa.me/919876543210?text=Hello%2C%20I%20would%20like%20to%20know%20more%20about%20property%20monitoring%20services." target="_blank" rel="noopener noreferrer"
-              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl text-base font-semibold text-emerald-800 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 transition-all">
-              <svg class="w-5 h-5 fill-emerald-600" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 012.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.07-.11-.22-.18-.47-.3z" />
-              </svg>
-              WhatsApp Us
-            </a>
           </div>
 
-          <!-- Trust Highlights -->
-          <div class="mt-9 pt-7 border-t border-slate-200 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0">
-            <div>
-              <p class="text-xl sm:text-2xl font-extrabold text-navy-900">Every 6 Mo</p>
-              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Physical Visits</p>
+          <!-- Trust Strip -->
+          <div class="mt-10 pt-7 border-t border-slate-200 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl mx-auto lg:mx-0">
+            <div class="bg-slate-50 lg:bg-transparent p-3 lg:p-0 rounded-xl">
+              <p class="text-sm sm:text-base font-extrabold text-navy-900">6-Month Visits</p>
+              <p class="text-xs text-slate-500 mt-0.5">Scheduled On-Site</p>
             </div>
-            <div>
-              <p class="text-xl sm:text-2xl font-extrabold text-navy-900">GPS + Date</p>
-              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Photo Proof</p>
+            <div class="bg-slate-50 lg:bg-transparent p-3 lg:p-0 rounded-xl">
+              <p class="text-sm sm:text-base font-extrabold text-navy-900">Geo-Tagged</p>
+              <p class="text-xs text-slate-500 mt-0.5">Photos &amp; Video</p>
             </div>
-            <div>
-              <p class="text-xl sm:text-2xl font-extrabold text-navy-900">100%</p>
-              <p class="text-xs sm:text-sm text-slate-500 mt-0.5">Digital Archive</p>
+            <div class="bg-slate-50 lg:bg-transparent p-3 lg:p-0 rounded-xl">
+              <p class="text-sm sm:text-base font-extrabold text-navy-900">Digital Archive</p>
+              <p class="text-xs text-slate-500 mt-0.5">Cloud Backup</p>
+            </div>
+            <div class="bg-slate-50 lg:bg-transparent p-3 lg:p-0 rounded-xl">
+              <p class="text-sm sm:text-base font-extrabold text-navy-900">Legal Ready</p>
+              <p class="text-xs text-slate-500 mt-0.5">Support On Alert</p>
             </div>
           </div>
         </div>
 
-        <!-- Right Visual Card (Clean Monitoring Summary Illustration) -->
+        <!-- Right Visual Card -->
         <div class="lg:col-span-5">
           <div class="bg-navy-900 rounded-2xl p-6 sm:p-7 text-white shadow-2xl shadow-navy-900/20 border border-slate-800 relative">
             <div class="flex items-center justify-between pb-4 border-b border-slate-800">
               <div>
-                <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Active Monitoring Card</p>
+                <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Live Monitoring Preview</p>
                 <p class="text-base font-bold mt-0.5">Plot #42 · Shankarpally, TS</p>
               </div>
               <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-semibold border border-emerald-500/30">
                 <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
-                Verified Safe
+                No Encroachment
               </span>
             </div>
 
-            <!-- Inline SVG Map / Boundary Illustration -->
             <div class="mt-5 rounded-xl overflow-hidden bg-slate-800/80 border border-slate-700/80 p-4">
               <svg viewBox="0 0 360 150" class="w-full h-auto" role="img" aria-label="Plot boundary verification preview">
                 <rect x="0" y="0" width="360" height="150" rx="10" fill="#1e293b" />
                 <path d="M0 40 H360 M0 85 H360 M0 125 H360 M60 0 V150 M140 0 V150 M220 0 V150 M300 0 V150" stroke="#334155" stroke-width="1" stroke-dasharray="4 4" />
-                <!-- Highlighted Plot Polygon -->
                 <polygon points="85,28 265,24 282,118 72,122" fill="rgba(16,185,129,0.18)" stroke="#10b981" stroke-width="2.5" />
-                <!-- Corner Boundary Stones -->
                 <circle cx="85" cy="28" r="5" fill="#10b981" />
                 <circle cx="265" cy="24" r="5" fill="#10b981" />
                 <circle cx="282" cy="118" r="5" fill="#10b981" />
                 <circle cx="72" cy="122" r="5" fill="#10b981" />
-                <!-- Road Label -->
                 <text x="180" y="142" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="Inter, sans-serif">30ft Approach Road · Clear Access</text>
-                <!-- Center Pin -->
                 <circle cx="176" cy="72" r="14" fill="rgba(16,185,129,0.25)" />
                 <circle cx="176" cy="72" r="6" fill="#34d399" />
               </svg>
             </div>
 
-            <!-- Status Rows -->
             <div class="mt-5 grid grid-cols-2 gap-3 text-xs">
               <div class="bg-slate-800/70 rounded-xl p-3 border border-slate-700/70">
-                <p class="text-slate-400">Encroachment Check</p>
-                <p class="font-semibold text-emerald-300 mt-1">None Detected ✓</p>
-              </div>
-              <div class="bg-slate-800/70 rounded-xl p-3 border border-slate-700/70">
                 <p class="text-slate-400">Boundary Pillars</p>
-                <p class="font-semibold text-white mt-1">4 / 4 Intact</p>
+                <p class="font-semibold text-emerald-300 mt-1">4 / 4 Intact ✓</p>
               </div>
               <div class="bg-slate-800/70 rounded-xl p-3 border border-slate-700/70">
-                <p class="text-slate-400">Photos Archived</p>
-                <p class="font-semibold text-white mt-1">18 Timestamped</p>
+                <p class="text-slate-400">Media Archived</p>
+                <p class="font-semibold text-white mt-1">18 Photos + 1 Video</p>
+              </div>
+              <div class="bg-slate-800/70 rounded-xl p-3 border border-slate-700/70">
+                <p class="text-slate-400">Geo-Tag Accuracy</p>
+                <p class="font-semibold text-white mt-1">±4m GPS Lock</p>
               </div>
               <div class="bg-slate-800/70 rounded-xl p-3 border border-slate-700/70">
                 <p class="text-slate-400">Next Scheduled Visit</p>
@@ -232,10 +226,10 @@
       <div class="text-center max-w-2xl mx-auto">
         <p class="text-xs font-bold uppercase tracking-widest text-emerald-700">Our Services</p>
         <h2 class="mt-2 text-2xl sm:text-3xl lg:text-4xl font-extrabold text-navy-900 tracking-tight">
-          Complete Protection for Land &amp; Rental Assets
+          Tailored Monitoring for Every Asset Type
         </h2>
         <p class="mt-3 text-slate-600 text-sm sm:text-base">
-          Choose your property category below to see how we monitor, document, and help safeguard your investment.
+          Switch between open land and rental homes to see exact deliverables included in each cycle.
         </p>
       </div>
 
@@ -254,142 +248,168 @@
       </div>
 
       <!-- Tab Panel 1: Open Plots & Farmlands -->
-      <div id="panel-plots" role="tabpanel" aria-labelledby="tab-plots" class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-          <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+      <div id="panel-plots" role="tabpanel" aria-labelledby="tab-plots" class="mt-10 space-y-8">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">6-Month Physical Visits</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Scheduled on-site inspections twice a year by our local field team so your plot or farmland is never left unmonitored for years.</p>
           </div>
-          <h3 class="text-lg font-bold text-navy-900">6-Month Physical Visits</h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Scheduled on-site inspections twice a year by our local field team so your plot or farmland is never left unmonitored for years.</p>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M5.07 19h13.86c1.54 0 2.5-1.67 1.73-3L13.73 4c-.77-1.33-2.69-1.33-3.46 0L3.34 16c-.77 1.33.19 3 1.73 3z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Boundary &amp; Encroachment Checks</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Verification of corner stones, fencing, approach roads, and signs of dumping, trespassing, or unauthorized structures with immediate alerts.</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Geo-Tagged Photo &amp; Video Proof</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">High-resolution photos and walkthrough videos stamped with date and GPS coordinates archived permanently for every visit.</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Development Activity Tracking</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Updates on new roads, neighboring constructions, utility poles, and surrounding layout changes affecting your plot landmarks.</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Legal Assistance &amp; Archive</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Historical inspection logs act as strong documentary evidence. If disputes arise, we connect you with local property lawyers for guidance.</p>
+          </div>
+
+          <div class="bg-navy-900 text-white rounded-2xl p-6 shadow-sm flex flex-col justify-between">
+            <div>
+              <p class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Custom Add-Ons</p>
+              <h3 class="text-lg font-bold mt-2">Fencing, Clearing &amp; Name Boards</h3>
+              <p class="mt-2 text-sm text-slate-300 leading-relaxed">On request, we coordinate local bush clearing, boundary pillar replacement, or "Owner Property" signboard installation.</p>
+            </div>
+            <a data-wa-msg="Hi SafeAsset, I would like to inquire about monitoring my Open Plot / Farmland (including add-ons like fencing or board installation)."
+               href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+               class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-400 hover:text-emerald-300">
+              Ask on WhatsApp →
+            </a>
+          </div>
         </div>
 
-        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-          <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01M5.07 19h13.86c1.54 0 2.5-1.67 1.73-3L13.73 4c-.77-1.33-2.69-1.33-3.46 0L3.34 16c-.77 1.33.19 3 1.73 3z"/></svg>
-          </div>
-          <h3 class="text-lg font-bold text-navy-900">Boundary &amp; Encroachment Checks</h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Inspection of fencing, corner stones, approach roads, and signs of dumping, trespassing, or unauthorized structures with immediate alerts.</p>
-        </div>
-
-        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-          <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-          </div>
-          <h3 class="text-lg font-bold text-navy-900">Timestamped Photo &amp; Video Proof</h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">High-resolution 360° site photos and walkthrough videos tagged with date and GPS coordinates stored permanently in your digital folder.</p>
-        </div>
-
-        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-          <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
-          </div>
-          <h3 class="text-lg font-bold text-navy-900">Development Activity Tracking</h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Stay informed about new roads, neighboring constructions, utility poles, and layout changes that may impact your asset's value or landmarks.</p>
-        </div>
-
-        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-          <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>
-          </div>
-          <h3 class="text-lg font-bold text-navy-900">Legal Assistance &amp; Archive</h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Historical inspection logs act as strong documentary evidence. If disputes arise, we connect you with local property lawyers for guidance.</p>
-        </div>
-
-        <div class="bg-navy-900 text-white rounded-2xl p-6 shadow-sm flex flex-col justify-between">
-          <div>
-            <p class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Custom Add-Ons</p>
-            <h3 class="text-lg font-bold mt-2">Need Fencing, Cleaning, or Name Board?</h3>
-            <p class="mt-2 text-sm text-slate-300 leading-relaxed">On request, we coordinate local clearing of overgrown bushes, boundary stone replacement, or "Owner Property" board installation.</p>
-          </div>
-          <a href="#contact" class="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-emerald-400 hover:text-emerald-300">
-            Request a quote →
+        <!-- Context-Specific WhatsApp CTA -->
+        <div class="flex justify-center">
+          <a data-wa-msg="Hi SafeAsset, I would like to inquire about monitoring my Open Plot / Farmland."
+             href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition-all">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 012.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.07-.11-.22-.18-.47-.3z" />
+            </svg>
+            Inquire About Open Plot / Farmland on WhatsApp
           </a>
         </div>
       </div>
 
       <!-- Tab Panel 2: Flats & Rental Homes -->
-      <div id="panel-flats" role="tabpanel" aria-labelledby="tab-flats" class="hidden mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-          <div class="w-11 h-11 rounded-xl bg-navy-50 text-navy-700 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2"/></svg>
+      <div id="panel-flats" role="tabpanel" aria-labelledby="tab-flats" class="hidden mt-10 space-y-8">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-11 h-11 rounded-xl bg-navy-50 text-navy-700 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V8a2 2 0 00-2-2h-5m-4 0V5a2 2 0 114 0v1m-4 0a2 2 0 104 0m-5 8a2 2 0 100-4 2 2 0 000 4zm0 0c1.306 0 2.417.835 2.83 2M9 14a3.001 3.001 0 00-2.83 2"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Tenant Verification &amp; Records</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Centralized digital copies of rental agreements, ID proofs, emergency contacts, and lease renewal reminders in one secure folder.</p>
           </div>
-          <h3 class="text-lg font-bold text-navy-900">Tenant Verification &amp; Records</h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Centralized digital copies of rental agreements, ID proofs, emergency contacts, and lease renewal reminders in one secure place.</p>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-11 h-11 rounded-xl bg-navy-50 text-navy-700 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Rent Payment Tracking</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Month-by-month rent ledger, security deposit logs, utility/society dues status, and clean annual summaries ready for tax filing.</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-11 h-11 rounded-xl bg-navy-50 text-navy-700 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Maintenance History</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Log plumbing, electrical, painting, and appliance repairs along with bills and photos so you always know what was spent and when.</p>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-11 h-11 rounded-xl bg-navy-50 text-navy-700 flex items-center justify-center mb-4">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+            </div>
+            <h3 class="text-lg font-bold text-navy-900">Move-In / Move-Out Checks</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">Room-by-room condition checklists with timestamped photos before handover and after exit to simplify deposit settlements.</p>
+          </div>
         </div>
 
-        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-          <div class="w-11 h-11 rounded-xl bg-navy-50 text-navy-700 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
-          </div>
-          <h3 class="text-lg font-bold text-navy-900">Rent Payment Tracking</h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Month-by-month rent ledger, security deposit logs, utility/society dues status, and clean annual summaries ready for tax filing.</p>
-        </div>
-
-        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-          <div class="w-11 h-11 rounded-xl bg-navy-50 text-navy-700 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
-          </div>
-          <h3 class="text-lg font-bold text-navy-900">Maintenance History</h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Log plumbing, electrical, painting, and appliance repairs along with bills and photos so you always know what was spent and when.</p>
-        </div>
-
-        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
-          <div class="w-11 h-11 rounded-xl bg-navy-50 text-navy-700 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
-          </div>
-          <h3 class="text-lg font-bold text-navy-900">Move-In / Move-Out Inspections</h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Room-by-room condition checklists with timestamped photos before handover and after exit to protect your property and simplify deposit settlements.</p>
+        <!-- Context-Specific WhatsApp CTA -->
+        <div class="flex justify-center">
+          <a data-wa-msg="Hi SafeAsset, I would like to inquire about managing records and tracking rent for my Flat / Rental Home."
+             href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-white bg-navy-900 hover:bg-navy-800 shadow-sm transition-all">
+            <svg class="w-5 h-5 fill-emerald-400" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 012.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.07-.11-.22-.18-.47-.3z" />
+            </svg>
+            Inquire About Flat / Rental Home on WhatsApp
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 4. HOW IT WORKS ==================== -->
+  <!-- ==================== 4. HOW IT WORKS TIMELINE ==================== -->
   <section id="how-it-works" class="py-16 md:py-24 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto">
         <p class="text-xs font-bold uppercase tracking-widest text-emerald-700">Simple Process</p>
         <h2 class="mt-2 text-2xl sm:text-3xl lg:text-4xl font-extrabold text-navy-900 tracking-tight">
-          How It Works in 4 Easy Steps
+          How It Works in 4 Clear Steps
         </h2>
         <p class="mt-3 text-slate-600 text-sm sm:text-base">
-          Designed to be effortless for owners living abroad or in another city.
+          Effortless end-to-end monitoring built for owners living abroad or in another city.
         </p>
       </div>
 
-      <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6 relative">
-        <!-- Step 1 -->
+      <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
         <div class="relative bg-slate-50 rounded-2xl p-6 border border-slate-200/80">
           <div class="w-10 h-10 rounded-full bg-navy-900 text-white font-bold text-sm flex items-center justify-center mb-4">01</div>
-          <h3 class="text-lg font-bold text-navy-900">Register Property</h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Share basic location details (city, survey/plot number, or flat address) via our enquiry form or WhatsApp.</p>
+          <h3 class="text-lg font-bold text-navy-900">Register Property Details</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Share basic location info (survey/plot number or flat address) via our enquiry form or WhatsApp.</p>
         </div>
 
-        <!-- Step 2 -->
         <div class="relative bg-slate-50 rounded-2xl p-6 border border-slate-200/80">
           <div class="w-10 h-10 rounded-full bg-navy-900 text-white font-bold text-sm flex items-center justify-center mb-4">02</div>
-          <h3 class="text-lg font-bold text-navy-900">Initial Verification</h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Our field representative conducts a baseline site visit, captures GPS coordinates, boundary markers, and current condition photos.</p>
+          <h3 class="text-lg font-bold text-navy-900">Baseline Verification Visit</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Our local representative visits the site, records exact GPS coordinates, boundary markers, and baseline photos.</p>
         </div>
 
-        <!-- Step 3 -->
         <div class="relative bg-slate-50 rounded-2xl p-6 border border-slate-200/80">
           <div class="w-10 h-10 rounded-full bg-navy-900 text-white font-bold text-sm flex items-center justify-center mb-4">03</div>
-          <h3 class="text-lg font-bold text-navy-900">Semi-Annual Check</h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Every 6 months, we revisit the site to check for encroachments, cleanliness, development changes, or tenant updates.</p>
+          <h3 class="text-lg font-bold text-navy-900">Every 6 Months Report</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Twice a year, we revisit and deliver a timestamped photo &amp; video report comparing against your baseline.</p>
         </div>
 
-        <!-- Step 4 -->
         <div class="relative bg-slate-50 rounded-2xl p-6 border border-slate-200/80">
           <div class="w-10 h-10 rounded-full bg-emerald-600 text-white font-bold text-sm flex items-center justify-center mb-4">04</div>
-          <h3 class="text-lg font-bold text-navy-900">Digital Archive &amp; Support</h3>
-          <p class="mt-2 text-sm text-slate-600 leading-relaxed">Receive a clean PDF + cloud folder link with all photos and logs—plus immediate legal referral support if any issue arises.</p>
+          <h3 class="text-lg font-bold text-navy-900">Ongoing Archive &amp; Alerts</h3>
+          <p class="mt-2 text-sm text-slate-600 leading-relaxed">All files stay organized in your private digital folder—with instant alerts and legal referral support if needed.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 5. INTERACTIVE SAMPLE REPORT PREVIEW ==================== -->
+  <!-- ==================== 5. INTERACTIVE SAMPLE INSPECTION REPORT ==================== -->
   <section id="sample-report" class="py-16 md:py-24 bg-slate-50 border-y border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto">
@@ -398,22 +418,21 @@
           Interactive Sample Inspection Report
         </h2>
         <p class="mt-3 text-slate-600 text-sm sm:text-base">
-          Preview what you receive after every 6-month physical check. Click the gallery tabs to inspect different views.
+          Preview what a SafeAsset 6-month report looks like. Click any tab below to switch views.
         </p>
       </div>
 
-      <!-- Report Card Container -->
       <div class="mt-10 bg-white rounded-3xl border border-slate-200 shadow-lg overflow-hidden max-w-5xl mx-auto">
         <!-- Report Header -->
         <div class="bg-navy-900 text-white px-6 py-5 sm:px-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
           <div>
             <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Report ID: #SA-2026-104 (Sample)</p>
-            <h3 class="text-lg sm:text-xl font-bold mt-1">Open Plot #42 · West Facing · 267 Sq. Yds</h3>
-            <p class="text-xs text-slate-300 mt-0.5">Near Shankarpally Road, Hyderabad · GPS: 17.4561° N, 78.1284° E</p>
+            <h3 class="text-lg sm:text-xl font-bold mt-1" id="report-header-title">Open Plot #42 · West Facing · 267 Sq. Yds</h3>
+            <p class="text-xs text-slate-300 mt-0.5" id="report-header-sub">Near Shankarpally Road, Hyderabad · GPS: 17.4561° N, 78.1284° E</p>
           </div>
-          <span class="inline-flex items-center self-start sm:self-auto gap-2 px-4 py-1.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 text-sm font-semibold">
+          <span id="report-status-badge" class="inline-flex items-center self-start sm:self-auto gap-2 px-4 py-1.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 text-sm font-semibold">
             <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-            All Clear · Safe
+            No Encroachment
           </span>
         </div>
 
@@ -432,48 +451,44 @@
             <p class="text-sm font-bold text-emerald-700 mt-1">No Intrusion Found</p>
           </div>
           <div class="p-4 sm:p-5">
-            <p class="text-xs font-medium text-slate-500">Cleanliness &amp; Access</p>
-            <p class="text-sm font-bold text-navy-900 mt-1">Minor Weeds · Road Open</p>
+            <p class="text-xs font-medium text-slate-500">Rent / Dues Status</p>
+            <p class="text-sm font-bold text-emerald-700 mt-1">Rent Received (Flat Demo)</p>
           </div>
         </div>
 
-        <!-- Gallery Tabs + Visual Display -->
-            <a data-email-link href="mailto:hello@safeasset.in"
-              class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-navy-700 shadow-sm transition-all">
-              <div class="w-11 h-11 rounded-xl bg-navy-50 text-navy-700 flex items-center justify-center shrink-0">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-              </div>
-              <div>
-                <p class="text-xs font-medium text-slate-500">Email Us</p>
-                <p class="text-sm font-bold text-navy-900 break-all" data-email>hello@safeasset.in</p>
-              </div>
-            </a>
+        <!-- Interactive Tabs + Content -->
+        <div class="p-5 sm:p-8">
+          <div class="flex flex-wrap items-center gap-2 mb-6" role="tablist" aria-label="Sample report views">
+            <button type="button" data-gallery="overview" class="gallery-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-900 text-white transition-all">Plot Overview &amp; GPS</button>
+            <button type="button" data-gallery="boundary" class="gallery-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Boundary Check</button>
+            <button type="button" data-gallery="video" class="gallery-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Walkthrough Video</button>
+            <button type="button" data-gallery="ledger" class="gallery-tab px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">Rental Ledger Summary</button>
+          </div>
 
-            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
-              <div class="w-11 h-11 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center shrink-0">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-              </div>
-              <div>
-                <p class="text-xs font-medium text-slate-500">Service Focus (Editable)</p>
-                <p class="text-sm font-bold text-navy-900" data-area>Hyderabad &amp; Surrounding Districts, TS</p>
-              </div>
+          <div class="grid md:grid-cols-12 gap-6 items-center">
+            <!-- Visual Frame -->
+            <div class="md:col-span-7 rounded-2xl overflow-hidden border border-slate-200 bg-slate-100" id="gallery-visual">
+              <!-- Populated by JavaScript -->
             </div>
 
             <!-- Field Notes Summary -->
             <div class="md:col-span-5 space-y-4">
               <div>
-                <p class="text-xs font-bold uppercase tracking-wider text-emerald-700" id="gallery-tag">Front Elevation Photo</p>
+                <p class="text-xs font-bold uppercase tracking-wider text-emerald-700" id="gallery-tag">Overview</p>
                 <h4 class="text-lg font-bold text-navy-900 mt-1" id="gallery-title">Clear 30ft Approach Road &amp; Open Plot</h4>
-                <p class="text-sm text-slate-600 leading-relaxed mt-2" id="gallery-notes">
-                  Approach road is completely accessible with gravel leveling completed by the layout association. No debris or illegal parking observed on your plot frontage.
-                </p>
-            <span class="text-lg font-bold text-white" data-brand>SafeAsset</span>
-          </div>
+                <p class="text-sm text-slate-600 leading-relaxed mt-2" id="gallery-notes"></p>
+              </div>
               <div class="p-4 rounded-xl bg-emerald-50/70 border border-emerald-200/70 text-xs text-emerald-900 space-y-1">
                 <p><strong class="font-semibold">Timestamp:</strong> <span id="gallery-time">18 Oct 2026, 10:42 AM IST</span></p>
-                <p><strong class="font-semibold">Geo-Tag:</strong> 17.4561° N, 78.1284° E (±4m accuracy)</p>
-                <p><strong class="font-semibold">Inspector Note:</strong> Recommended light weed clearing before next monsoon.</p>
+                <p><strong class="font-semibold">Reference:</strong> <span id="gallery-ref">17.4561° N, 78.1284° E (±4m)</span></p>
+                <p><strong class="font-semibold">Status Note:</strong> <span id="gallery-note-extra">Recommended light weed clearing before next monsoon.</span></p>
               </div>
+              <a data-wa-msg="Hi SafeAsset, please share a sample PDF inspection report on WhatsApp."
+                 href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+                 class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 shadow-sm transition-all">
+                Request Sample PDF on WhatsApp
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+              </a>
             </div>
           </div>
         </div>
@@ -481,7 +496,128 @@
     </div>
   </section>
 
-  <!-- ==================== 6. INTERACTIVE FAQ ACCORDION ==================== -->
+  <!-- ==================== 6. SIMPLE TRANSPARENT PLANS ==================== -->
+  <section id="plans" class="py-16 md:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <p class="text-xs font-bold uppercase tracking-widest text-emerald-700">Simple Plans</p>
+        <h2 class="mt-2 text-2xl sm:text-3xl lg:text-4xl font-extrabold text-navy-900 tracking-tight">
+          Flexible Annual Monitoring Tiers
+        </h2>
+        <p class="mt-3 text-slate-600 text-sm sm:text-base">
+          Transparent quotes tailored to your property size, location distance, and visit frequency. No hidden charges.
+        </p>
+      </div>
+
+      <div class="mt-12 grid md:grid-cols-3 gap-6 lg:gap-8">
+        <!-- Plan 1: Open Plot Care -->
+        <div class="rounded-3xl p-7 border border-slate-200 bg-white shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-emerald-700">Most Popular</p>
+            <h3 class="text-xl font-extrabold text-navy-900 mt-1">Open Plot Care</h3>
+            <p class="text-2xl font-extrabold text-navy-900 mt-4">Custom Quote</p>
+            <p class="text-xs text-slate-500 mt-1">Final pricing starting soon · Per plot / year</p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-600">
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span> 2 Scheduled Physical Visits (Every 6 Months)</li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Boundary Pillars &amp; Encroachment Check</li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Geo-Tagged Photos &amp; Walkthrough Video</li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Private Digital Archive Folder</li>
+            </ul>
+          </div>
+          <a data-wa-msg="Hi SafeAsset, I would like to get a quote for the 'Open Plot Care' plan."
+             href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+             class="mt-8 w-full inline-flex items-center justify-center px-5 py-3 rounded-xl text-sm font-semibold text-white bg-navy-900 hover:bg-navy-800 transition-colors">
+            Get Quote on WhatsApp
+          </a>
+        </div>
+
+        <!-- Plan 2: Farmland Shield -->
+        <div class="rounded-3xl p-7 border-2 border-emerald-500 bg-emerald-50/30 shadow-md flex flex-col justify-between relative">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-emerald-600 text-white text-[11px] font-bold uppercase tracking-wider mb-2">Recommended for NRIs</span>
+            <h3 class="text-xl font-extrabold text-navy-900">Farmland Shield</h3>
+            <p class="text-2xl font-extrabold text-navy-900 mt-4">Custom Quote</p>
+            <p class="text-xs text-slate-500 mt-1">Based on acreage &amp; distance · Per year</p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-700">
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Semi-Annual Full Perimeter Walk &amp; Video</li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Fencing, Borewell &amp; Access Road Check</li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Nearby Development Activity Updates</li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Priority Alert &amp; Local Legal Referral</li>
+            </ul>
+          </div>
+          <a data-wa-msg="Hi SafeAsset, I would like to get a quote for the 'Farmland Shield' plan."
+             href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+             class="mt-8 w-full inline-flex items-center justify-center px-5 py-3 rounded-xl text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 transition-colors">
+            Get Quote on WhatsApp
+          </a>
+        </div>
+
+        <!-- Plan 3: Rental Flat Manager -->
+        <div class="rounded-3xl p-7 border border-slate-200 bg-white shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+          <div>
+            <p class="text-xs font-bold uppercase tracking-wider text-navy-700">For Rental Assets</p>
+            <h3 class="text-xl font-extrabold text-navy-900 mt-1">Rental Flat Manager</h3>
+            <p class="text-2xl font-extrabold text-navy-900 mt-4">Custom Quote</p>
+            <p class="text-xs text-slate-500 mt-1">Starting soon · Per flat or house / year</p>
+            <ul class="mt-6 space-y-3 text-sm text-slate-600">
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Tenant ID, Agreement &amp; Renewal Logs</li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Monthly Rent &amp; Deposit Ledger</li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Maintenance Bills &amp; Repair History</li>
+              <li class="flex items-start gap-2.5"><span class="text-emerald-600 font-bold">✓</span> Move-In / Move-Out Photo Checklists</li>
+            </ul>
+          </div>
+          <a data-wa-msg="Hi SafeAsset, I would like to get a quote for the 'Rental Flat Manager' plan."
+             href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+             class="mt-8 w-full inline-flex items-center justify-center px-5 py-3 rounded-xl text-sm font-semibold text-white bg-navy-900 hover:bg-navy-800 transition-colors">
+            Get Quote on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. EARLY FEEDBACK / TESTIMONIALS ==================== -->
+  <section class="py-16 md:py-20 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto">
+        <p class="text-xs font-bold uppercase tracking-widest text-emerald-700">Early Feedback (Example Placeholders)</p>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-navy-900 tracking-tight">
+          Why Property Owners Need SafeAsset
+        </h2>
+      </div>
+
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm">
+          <div class="flex items-center gap-1 text-emerald-500 text-sm mb-3">★★★★★</div>
+          <p class="text-sm text-slate-600 leading-relaxed">"Living in the US, I hadn't seen my Hyderabad plot in 6 years. Getting geo-tagged photos and boundary pillar checks twice a year gives my whole family real peace of mind."</p>
+          <div class="mt-4 pt-4 border-t border-slate-100">
+            <p class="text-sm font-bold text-navy-900">Srinivas R. <span class="font-normal text-slate-400">(Example)</span></p>
+            <p class="text-xs text-slate-500">NRI · Dallas, USA · Open Plot Owner</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm">
+          <div class="flex items-center gap-1 text-emerald-500 text-sm mb-3">★★★★★</div>
+          <p class="text-sm text-slate-600 leading-relaxed">"Having a single digital folder with my tenant's lease agreement, rent receipts, and repair bills makes annual tax filing and renewals completely stress-free."</p>
+          <div class="mt-4 pt-4 border-t border-slate-100">
+            <p class="text-sm font-bold text-navy-900">Anitha K. <span class="font-normal text-slate-400">(Example)</span></p>
+            <p class="text-xs text-slate-500">Bengaluru · 2BHK Rental Flat Owner</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm">
+          <div class="flex items-center gap-1 text-emerald-500 text-sm mb-3">★★★★★</div>
+          <p class="text-sm text-slate-600 leading-relaxed">"Areas outside the city change so fast. Knowing about new roads and neighboring constructions every 6 months keeps us updated without flying down every year."</p>
+          <div class="mt-4 pt-4 border-t border-slate-100">
+            <p class="text-sm font-bold text-navy-900">Pradeep M. <span class="font-normal text-slate-400">(Example)</span></p>
+            <p class="text-xs text-slate-500">NRI · London, UK · Farmland Owner</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. INTERACTIVE FAQ ACCORDION ==================== -->
   <section id="faq" class="py-16 md:py-24 bg-white">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center">
@@ -489,102 +625,84 @@
         <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-navy-900 tracking-tight">
           Frequently Asked Questions
         </h2>
-        <p class="mt-3 text-slate-600 text-sm sm:text-base">
-          Common questions from NRIs and property owners before getting started.
-        </p>
       </div>
 
       <div class="mt-10 space-y-3" id="faqAccordion">
-        <!-- FAQ Item 1 -->
         <div class="border border-slate-200 rounded-2xl overflow-hidden bg-white">
           <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-navy-900 hover:bg-slate-50 transition-colors" aria-expanded="true">
-            <span>How frequently do you physically visit the property?</span>
+            <span>How do you verify plot boundaries?</span>
             <svg class="faq-icon w-5 h-5 text-emerald-600 shrink-0 transition-transform rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div class="faq-content px-5 pb-5 text-sm text-slate-600 leading-relaxed">
-            Our standard monitoring plan includes <strong>two scheduled physical inspections per year (once every 6 months)</strong>. If you need an urgent ad-hoc check—such as after heavy rains or hearing news about nearby construction—we can arrange an extra visit on request.
+            During the baseline visit, we locate your plot using layout maps and GPS coordinates, then photograph every corner stone/pillar and approach road. On every 6-month visit, we re-verify those exact points against the baseline photos.
           </div>
         </div>
 
-        <!-- FAQ Item 2 -->
         <div class="border border-slate-200 rounded-2xl overflow-hidden bg-white">
           <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-navy-900 hover:bg-slate-50 transition-colors" aria-expanded="false">
-            <span>What kind of photo and video proof do I receive?</span>
+            <span>What happens if encroachment or dumping is found?</span>
             <svg class="faq-icon w-5 h-5 text-emerald-600 shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed">
-            Every report includes timestamped and GPS-tagged photos of the frontage, approach road, all boundary stones/fencing, and surrounding development, along with a short walkthrough video and a clean PDF summary archived in your private cloud folder.
+            We alert you immediately via WhatsApp and email with timestamped photos and video evidence. Your chronological archive supports any legal notice, and we can connect you with local property lawyers for guidance.
           </div>
         </div>
 
-        <!-- FAQ Item 3 -->
         <div class="border border-slate-200 rounded-2xl overflow-hidden bg-white">
           <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-navy-900 hover:bg-slate-50 transition-colors" aria-expanded="false">
-            <span>How are legal issues or encroachments handled?</span>
+            <span>How do NRIs receive photos, videos, and reports?</span>
             <svg class="faq-icon w-5 h-5 text-emerald-600 shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed">
-            If we spot unauthorized occupation, missing pillars, or dumping, we notify you immediately with visual evidence. Your chronological archive of timestamped reports supports legal action, and we can connect you with verified local property lawyers to assist with notices or formal resolution.
+            After each inspection, we upload your PDF report, high-resolution photos, and walkthrough video to a private, view-only cloud folder shared exclusively with your email address, and send you a direct notification on WhatsApp.
           </div>
         </div>
 
-        <!-- FAQ Item 4 -->
         <div class="border border-slate-200 rounded-2xl overflow-hidden bg-white">
           <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-navy-900 hover:bg-slate-50 transition-colors" aria-expanded="false">
-            <span>How are tenant records and rent details maintained for flats?</span>
+            <span>Is my property and document data safe?</span>
             <svg class="faq-icon w-5 h-5 text-emerald-600 shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed">
-            We maintain a neat digital record containing your tenant's lease agreement, ID copies, monthly rent payment status, security deposit logs, maintenance bills, and move-in/move-out condition photos—accessible to you anytime via your shared archive.
+            Yes. Your exact GPS coordinates, ownership details, inspection photos, and tenant agreements are strictly confidential and never published publicly or shared with third parties without your written permission.
           </div>
         </div>
 
-        <!-- FAQ Item 5 -->
         <div class="border border-slate-200 rounded-2xl overflow-hidden bg-white">
           <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-navy-900 hover:bg-slate-50 transition-colors" aria-expanded="false">
-            <span>How does pricing work?</span>
+            <span>How does billing work?</span>
             <svg class="faq-icon w-5 h-5 text-emerald-600 shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
           </button>
           <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed">
-            Pricing is an affordable annual subscription per property, based on location distance, property type (open plot, farmland, or flat), and whether you need add-ons like fencing or tenant coordination. Reach out for a transparent, no-obligation quote.
-          </div>
-        </div>
-
-        <!-- FAQ Item 6 -->
-        <div class="border border-slate-200 rounded-2xl overflow-hidden bg-white">
-          <button type="button" class="faq-btn w-full flex items-center justify-between gap-4 px-5 py-4 text-left font-semibold text-navy-900 hover:bg-slate-50 transition-colors" aria-expanded="false">
-            <span>How is my property data and privacy protected?</span>
-            <svg class="faq-icon w-5 h-5 text-emerald-600 shrink-0 transition-transform" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
-          </button>
-          <div class="faq-content hidden px-5 pb-5 text-sm text-slate-600 leading-relaxed">
-            Your ownership details, exact GPS coordinates, photos, and tenant documents are strictly confidential. We never publish personal property data publicly or share it with third parties without your explicit written permission.
+            Plans are billed on a simple annual subscription per property, quoted upfront based on property type and travel distance from the city hub. Reach out on WhatsApp for a free, no-obligation quote.
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 7. CONTACT / ENQUIRY FORM ==================== -->
+  <!-- ==================== 9. VALIDATED ENQUIRY FORM + LIVE WA PREVIEW ==================== -->
   <section id="contact" class="py-16 md:py-24 bg-slate-50 border-t border-slate-200/80">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-        <!-- Left Contact Info -->
+        <!-- Left Info + Live WhatsApp Preview -->
         <div class="lg:col-span-5 space-y-6">
           <div>
             <p class="text-xs font-bold uppercase tracking-widest text-emerald-700">Get In Touch</p>
             <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold text-navy-900 tracking-tight">
-              Protect Your Property From Anywhere
+              Start Monitoring Your Property
             </h2>
             <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
-              Send us your property details for a free initial consultation. We typically respond within 24 hours on WhatsApp or email.
+              Fill out the form to generate a structured WhatsApp enquiry—or copy the message directly if you're on desktop.
             </p>
           </div>
 
-          <div class="space-y-4">
-            <a data-whatsapp-link href="https://wa.me/919876543210?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20property%20monitoring." target="_blank" rel="noopener noreferrer"
-              class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-emerald-300 shadow-sm transition-all">
-              <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
-                <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 012.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.07-.11-.22-.18-.47-.3z"/></svg>
+          <div class="space-y-3">
+            <a data-wa-msg="Hi SafeAsset, I would like to know more about your property monitoring services."
+               href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+               class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-emerald-300 shadow-sm transition-all">
+              <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 012.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.07-.11-.22-.18-.47-.3z"/></svg>
               </div>
               <div>
                 <p class="text-xs font-medium text-slate-500">WhatsApp Direct</p>
@@ -592,33 +710,36 @@
               </div>
             </a>
 
-            <a data-email-link href="mailto:hello@assetguardindia.example"
-              class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-navy-700 shadow-sm transition-all">
-              <div class="w-11 h-11 rounded-xl bg-navy-50 text-navy-700 flex items-center justify-center shrink-0">
+            <a data-email-link href="mailto:hello@safeasset.in"
+               class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 hover:border-navy-700 shadow-sm transition-all">
+              <div class="w-10 h-10 rounded-xl bg-navy-50 text-navy-700 flex items-center justify-center shrink-0">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
               </div>
               <div>
-                <p class="text-xs font-medium text-slate-500">Email Us</p>
-                <p class="text-sm font-bold text-navy-900 break-all" data-email>hello@assetguardindia.example</p>
+                <p class="text-xs font-medium text-slate-500">Email</p>
+                <p class="text-sm font-bold text-navy-900 break-all" data-email>hello@safeasset.in</p>
               </div>
             </a>
+          </div>
 
-            <div class="flex items-center gap-4 p-4 rounded-2xl bg-white border border-slate-200 shadow-sm">
-              <div class="w-11 h-11 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center shrink-0">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-              </div>
-              <div>
-                <p class="text-xs font-medium text-slate-500">Service Focus (Editable)</p>
-                <p class="text-sm font-bold text-navy-900">Hyderabad &amp; Surrounding Districts, TS</p>
-              </div>
+          <!-- Live WhatsApp Message Preview Card -->
+          <div class="rounded-2xl bg-navy-900 text-slate-200 p-5 border border-slate-800 shadow-sm">
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Live WhatsApp Message Preview</span>
+              <button type="button" id="copyPreviewBtn"
+                class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 transition-colors">
+                Copy Message
+              </button>
             </div>
+            <pre id="waMessagePreview" class="text-xs font-sans whitespace-pre-wrap leading-relaxed text-slate-300 bg-slate-950/60 p-3.5 rounded-xl border border-slate-800"></pre>
+            <p id="copyStatus" class="hidden text-xs text-emerald-400 font-medium mt-2">✓ Message copied to clipboard!</p>
           </div>
         </div>
 
         <!-- Right Enquiry Form -->
         <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
           <h3 class="text-xl font-bold text-navy-900">Request a Free Consultation</h3>
-          <p class="text-sm text-slate-500 mt-1">Fill out the details below and send directly via WhatsApp or save a confirmation.</p>
+          <p class="text-sm text-slate-500 mt-1">All fields marked * are required.</p>
 
           <form id="enquiryForm" class="mt-6 space-y-4" novalidate>
             <div class="grid sm:grid-cols-2 gap-4">
@@ -628,16 +749,16 @@
                   class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500" />
               </div>
               <div>
-                <label for="email" class="block text-xs font-semibold text-slate-700 mb-1.5">Email Address *</label>
-                <input id="email" name="email" type="email" required placeholder="e.g., ramesh@email.com"
+                <label for="phone" class="block text-xs font-semibold text-slate-700 mb-1.5">Phone / WhatsApp *</label>
+                <input id="phone" name="phone" type="tel" required placeholder="+1 555 234 5678 / +91..."
                   class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500" />
               </div>
             </div>
 
             <div class="grid sm:grid-cols-2 gap-4">
               <div>
-                <label for="phone" class="block text-xs font-semibold text-slate-700 mb-1.5">Phone / WhatsApp *</label>
-                <input id="phone" name="phone" type="tel" required placeholder="+1 555 234 5678 / +91..."
+                <label for="email" class="block text-xs font-semibold text-slate-700 mb-1.5">Email Address *</label>
+                <input id="email" name="email" type="email" required placeholder="e.g., ramesh@email.com"
                   class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500" />
               </div>
               <div>
@@ -646,27 +767,36 @@
                   class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
                   <option value="">Select type...</option>
                   <option value="Open Plot">Open Plot</option>
-                  <option value="Farmland / Agricultural Land">Farmland / Agricultural Land</option>
-                  <option value="Flat / Apartment (Rental)">Flat / Apartment (Rental)</option>
-                  <option value="Independent House">Independent House</option>
+                  <option value="Farmland">Farmland</option>
+                  <option value="Flat or House">Flat or House</option>
                   <option value="Multiple Properties">Multiple Properties</option>
                 </select>
               </div>
             </div>
 
-            <div>
-              <label for="cityArea" class="block text-xs font-semibold text-slate-700 mb-1.5">City / Area of Property *</label>
-              <input id="cityArea" name="cityArea" type="text" required placeholder="e.g., Shankarpally, Hyderabad"
-                class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500" />
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="cityArea" class="block text-xs font-semibold text-slate-700 mb-1.5">City / Area in India *</label>
+                <input id="cityArea" name="cityArea" type="text" required placeholder="e.g., Shankarpally, Hyderabad"
+                  class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500" />
+              </div>
+              <div>
+                <label for="currentLocation" class="block text-xs font-semibold text-slate-700 mb-1.5">Current Location *</label>
+                <select id="currentLocation" name="currentLocation" required
+                  class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500">
+                  <option value="NRI Abroad">NRI Abroad</option>
+                  <option value="India">India</option>
+                </select>
+              </div>
             </div>
 
             <div>
-              <label for="message" class="block text-xs font-semibold text-slate-700 mb-1.5">Message / Requirements</label>
-              <textarea id="message" name="message" rows="3" placeholder="Tell us about your monitoring or tenant tracking needs..."
+              <label for="message" class="block text-xs font-semibold text-slate-700 mb-1.5">Optional Notes</label>
+              <textarea id="message" name="message" rows="3" placeholder="Any specific concerns, survey number, or preferred callback time..."
                 class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 resize-none"></textarea>
             </div>
 
-            <!-- Inline Error / Confirmation Message Box (No alert() used) -->
+            <!-- Inline Feedback (No alert() used) -->
             <div id="formFeedback" class="hidden rounded-xl p-4 text-sm font-medium" role="status" aria-live="polite"></div>
 
             <button type="submit"
@@ -680,89 +810,143 @@
     </div>
   </section>
 
-  <!-- ==================== 8. FOOTER ==================== -->
+  <!-- ==================== 10. FOOTER ==================== -->
   <footer class="bg-navy-950 text-slate-300 pt-14 pb-10 border-t border-slate-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-800">
-        <!-- Brand Column -->
-        <div class="sm:col-span-2 lg:col-span-1">
+        <div>
           <div class="flex items-center gap-2.5">
             <div class="w-9 h-9 rounded-xl bg-emerald-600/20 text-emerald-400 flex items-center justify-center border border-emerald-500/30">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
               </svg>
             </div>
-            <span class="text-lg font-bold text-white" data-brand>AssetGuard India</span>
+            <span class="text-lg font-bold text-white" data-brand>SafeAsset</span>
           </div>
           <p class="mt-3 text-sm text-slate-400 leading-relaxed">
-            Helping NRIs and absentee owners monitor plots, farmlands, and rental homes with transparent 6-month physical inspections and digital archives.
+            6-month physical inspections, geo-tagged photo &amp; video archives, and rental tracking for NRIs and absentee owners across <span data-area>Hyderabad &amp; Telangana</span>.
           </p>
         </div>
 
-        <!-- Quick Links -->
         <div>
           <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3">Quick Links</h4>
           <ul class="space-y-2 text-sm">
-            <li><a href="#home" class="hover:text-emerald-400 transition-colors">Home</a></li>
             <li><a href="#services" class="hover:text-emerald-400 transition-colors">Services</a></li>
             <li><a href="#how-it-works" class="hover:text-emerald-400 transition-colors">How It Works</a></li>
             <li><a href="#sample-report" class="hover:text-emerald-400 transition-colors">Sample Report</a></li>
+            <li><a href="#plans" class="hover:text-emerald-400 transition-colors">Plans</a></li>
             <li><a href="#faq" class="hover:text-emerald-400 transition-colors">FAQ</a></li>
           </ul>
         </div>
 
-        <!-- Contact Details -->
         <div>
           <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3">Contact</h4>
           <ul class="space-y-2 text-sm text-slate-400">
             <li>Phone: <span class="text-slate-200" data-phone>+91 98765 43210</span></li>
-            <li>Email: <span class="text-slate-200 break-all" data-email>hello@safeasset.in</span></li>
-            <li>Location: <span class="text-slate-200" data-area>Hyderabad &amp; Surrounding Districts, TS</span></li>
+            <li>Email: <a data-email-link href="mailto:hello@safeasset.in" class="text-slate-200 hover:text-emerald-400 break-all" data-email>hello@safeasset.in</a></li>
+            <li>WhatsApp: <a data-wa-msg="Hi SafeAsset, I would like to connect with your team." href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">Start Chat →</a></li>
+            <li>Service Area: <span class="text-slate-200" data-area>Hyderabad &amp; Telangana</span></li>
           </ul>
         </div>
 
-        <!-- Legal Placeholders -->
         <div>
           <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3">Legal</h4>
-          <ul class="space-y-2 text-sm">
-            <li><a href="#contact" class="hover:text-emerald-400 transition-colors">Privacy Policy (Placeholder)</a></li>
-            <li><a href="#contact" class="hover:text-emerald-400 transition-colors">Terms of Service (Placeholder)</a></li>
-            <li><a href="#contact" class="hover:text-emerald-400 transition-colors">Disclaimer (Placeholder)</a></li>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li><a href="#contact" class="hover:text-emerald-400 transition-colors">Privacy Policy</a></li>
+            <li><a href="#contact" class="hover:text-emerald-400 transition-colors">Terms of Service</a></li>
+            <li><a href="#contact" class="hover:text-emerald-400 transition-colors">Disclaimer</a></li>
           </ul>
         </div>
       </div>
 
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
         <p>© <span id="year">2026</span> <span data-brand>SafeAsset</span>. All rights reserved.</p>
-        <p>Hosted on GitHub Pages · Placeholder details for preview</p>
+        <p>Built for GitHub Pages · Placeholder contact details</p>
       </div>
     </div>
   </footer>
 
-  <!-- ==================== VANILLA JAVASCRIPT ==================== -->
+  <!-- ==================== 11. FLOATING WHATSAPP QUICK-CHAT WIDGET ==================== -->
+  <div class="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-3">
+    <!-- Popup Menu -->
+    <div id="waQuickMenu" class="hidden w-72 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="bg-navy-900 text-white px-4 py-3 flex items-center justify-between">
+        <div>
+          <p class="text-sm font-bold" data-brand>SafeAsset</p>
+          <p class="text-[11px] text-emerald-300">Typically replies within a few hours</p>
+        </div>
+        <button id="closeWaMenu" type="button" class="text-slate-400 hover:text-white p-1" aria-label="Close quick chat">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-3 space-y-2 bg-slate-50">
+        <p class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 px-1">Choose a quick topic:</p>
+        <a data-wa-msg="Hi SafeAsset, I would like to monitor my Open Plot / Farmland."
+           href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+           class="block px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-emerald-400 text-xs font-semibold text-navy-900 shadow-sm transition-all">
+          🌿 Monitor Open Plot / Farmland
+        </a>
+        <a data-wa-msg="Hi SafeAsset, I would like to manage records for my Rental Flat / Home."
+           href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+           class="block px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-emerald-400 text-xs font-semibold text-navy-900 shadow-sm transition-all">
+          🏢 Manage Rental Flat / Home
+        </a>
+        <a data-wa-msg="Hi SafeAsset, I have a general question / would like to request an NRI callback."
+           href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+           class="block px-3.5 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-emerald-400 text-xs font-semibold text-navy-900 shadow-sm transition-all">
+          📞 General Question / NRI Callback
+        </a>
+      </div>
+    </div>
+
+    <!-- Floating Trigger Button -->
+    <button id="waFloatBtn" type="button" aria-expanded="false" aria-controls="waQuickMenu"
+      class="inline-flex items-center gap-2.5 pl-4 pr-5 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-xl shadow-emerald-700/30 transition-all hover:scale-105 focus:outline-none focus:ring-2 focus:ring-emerald-400 focus:ring-offset-2">
+      <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 01-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 012.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.07-.11-.22-.18-.47-.3z" />
+      </svg>
+      <span>Chat with us</span>
+    </button>
+  </div>
+
+  <!-- ==================== CENTRALISED CONFIG & VANILLA JS ==================== -->
   <script>
     /**
      * =========================================================================
-     * 1. EASY EDIT CONFIGURATION — Update these 4 lines before publishing!
+     * 1. CENTRALISED SITE_CONFIG
+     * Replace the values below with your real details before going live.
+     * - whatsappNumber: Digits ONLY (country code + number, NO '+', spaces, or dashes)
+     *                   Example for India: "919876543210"
      * =========================================================================
      */
     const SITE_CONFIG = {
       brandName: "SafeAsset",
-      whatsappNumber: "919876543210", // Country code + number, NO '+' or spaces
-      phoneDisplay: "+91 98765 43210",
-      contactEmail: "hello@safeasset.in",
-      serviceArea: "Hyderabad & Surrounding Districts, TS"
+      tagline: "6-Month Physical Checks & Digital Records for Your Plots & Flats",
+      whatsappNumber: "919876543210",
+      displayPhone: "+91 98765 43210",
+      email: "hello@safeasset.in",
+      serviceArea: "Hyderabad & Telangana"
     };
 
-    // Apply config values across the page
+    // Helper: Build official WhatsApp URL with proper encoding
+    function buildWhatsAppUrl(message) {
+      return `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(message)}`;
+    }
+
+    // Populate brand text & contact details across the page
     document.querySelectorAll("[data-brand]").forEach(el => el.textContent = SITE_CONFIG.brandName);
-    document.querySelectorAll("[data-phone]").forEach(el => el.textContent = SITE_CONFIG.phoneDisplay);
-    document.querySelectorAll("[data-email]").forEach(el => el.textContent = SITE_CONFIG.contactEmail);
+    document.querySelectorAll("[data-tagline]").forEach(el => el.textContent = SITE_CONFIG.tagline);
+    document.querySelectorAll("[data-phone]").forEach(el => el.textContent = SITE_CONFIG.displayPhone);
+    document.querySelectorAll("[data-email]").forEach(el => el.textContent = SITE_CONFIG.email);
     document.querySelectorAll("[data-area]").forEach(el => el.textContent = SITE_CONFIG.serviceArea);
-    document.querySelectorAll("[data-email-link]").forEach(el => el.href = `mailto:${SITE_CONFIG.contactEmail}`);
-    document.querySelectorAll("[data-whatsapp-link]").forEach(el => {
-      el.href = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(`Hello ${SITE_CONFIG.brandName}, I would like to know more about your property monitoring services.`)}`;
+    document.querySelectorAll("[data-email-link]").forEach(el => el.href = `mailto:${SITE_CONFIG.email}`);
+
+    // Dynamically update EVERY WhatsApp link on the page from SITE_CONFIG
+    document.querySelectorAll("[data-wa-msg]").forEach(el => {
+      const msg = el.getAttribute("data-wa-msg");
+      el.setAttribute("href", buildWhatsAppUrl(msg));
     });
+
     document.getElementById("year").textContent = new Date().getFullYear();
 
     /**
@@ -790,7 +974,7 @@
     });
 
     /**
-     * 3. Interactive Services Tabs (Open Plots vs Flats)
+     * 3. Interactive Services Tabs
      */
     const tabPlots = document.getElementById("tab-plots");
     const tabFlats = document.getElementById("tab-flats");
@@ -801,7 +985,6 @@
       const isPlots = active === "plots";
       tabPlots.setAttribute("aria-selected", String(isPlots));
       tabFlats.setAttribute("aria-selected", String(!isPlots));
-
       panelPlots.classList.toggle("hidden", !isPlots);
       panelFlats.classList.toggle("hidden", isPlots);
 
@@ -825,16 +1008,21 @@
     tabFlats.addEventListener("click", () => switchServiceTab("flats"));
 
     /**
-     * 4. Interactive Sample Report Gallery Tabs
+     * 4. Interactive Sample Inspection Report (4 Tabs)
      */
     const galleryData = {
-      front: {
-        tag: "Front Elevation Photo",
+      overview: {
+        headerTitle: "Open Plot #42 · West Facing · 267 Sq. Yds",
+        headerSub: "Near Shankarpally Road, Hyderabad · GPS: 17.4561° N, 78.1284° E",
+        badge: "No Encroachment",
+        tag: "Plot Overview & GPS",
         title: "Clear 30ft Approach Road & Open Plot",
-        notes: "Approach road is completely accessible with gravel leveling completed by the layout association. No debris or illegal parking observed on your plot frontage.",
+        notes: "Approach road is completely accessible with gravel leveling completed. No debris, unauthorized sheds, or illegal parking observed on the plot frontage.",
         time: "18 Oct 2026, 10:42 AM IST",
-        svg: `
-          <svg viewBox="0 0 600 320" class="w-full h-auto block" role="img" aria-label="Sample front view illustration of an open plot">
+        ref: "17.4561° N, 78.1284° E (±4m accuracy)",
+        extra: "Recommended light weed clearing before next monsoon.",
+        html: `
+          <svg viewBox="0 0 600 320" class="w-full h-auto block" role="img" aria-label="Plot overview and GPS illustration">
             <rect width="600" height="190" fill="#dbeafe"/>
             <circle cx="490" cy="70" r="34" fill="#fde68a"/>
             <rect y="190" width="600" height="130" fill="#a7f3d0"/>
@@ -844,18 +1032,23 @@
             <rect x="240" y="155" width="110" height="45" rx="6" fill="#0f172a"/>
             <rect x="291" y="200" width="8" height="32" fill="#334155"/>
             <text x="295" y="176" text-anchor="middle" fill="#34d399" font-size="11" font-weight="700" font-family="Inter, sans-serif">PLOT #42</text>
-            <text x="295" y="191" text-anchor="middle" fill="#f8fafc" font-size="9" font-family="Inter, sans-serif">VERIFIED OWNER</text>
-            <rect x="16" y="16" width="190" height="28" rx="8" fill="rgba(15,23,42,0.8)"/>
-            <text x="28" y="34" fill="#f8fafc" font-size="11" font-weight="600" font-family="Inter, sans-serif">18 Oct 2026 · Front View</text>
+            <text x="295" y="191" text-anchor="middle" fill="#f8fafc" font-size="9" font-family="Inter, sans-serif">SAFEASSET VERIFIED</text>
+            <rect x="16" y="16" width="215" height="28" rx="8" fill="rgba(15,23,42,0.85)"/>
+            <text x="28" y="34" fill="#f8fafc" font-size="11" font-weight="600" font-family="Inter, sans-serif">18 Oct 2026 · GPS Verified</text>
           </svg>`
       },
       boundary: {
-        tag: "Corner Boundary Check",
+        headerTitle: "Open Plot #42 · Boundary Pillar Audit",
+        headerSub: "All 4 Corner Stones Verified Against Baseline Visit",
+        badge: "No Encroachment",
+        tag: "Boundary Check",
         title: "All 4 Boundary Pillars Intact & Visible",
-        notes: "North-West, North-East, South-West, and South-East granite boundary stones were individually photographed. No shifting, breakage, or fence tampering detected.",
+        notes: "North-West, North-East, South-West, and South-East granite pillars were individually photographed. No shifting, breakage, or fence tampering detected.",
         time: "18 Oct 2026, 10:49 AM IST",
-        svg: `
-          <svg viewBox="0 0 600 320" class="w-full h-auto block" role="img" aria-label="Sample boundary stone verification illustration">
+        ref: "Matched Baseline #SA-2026-041",
+        extra: "Plot dimensions match deed records visually.",
+        html: `
+          <svg viewBox="0 0 600 320" class="w-full h-auto block" role="img" aria-label="Boundary check illustration">
             <rect width="600" height="320" fill="#ecfdf5"/>
             <polygon points="120,70 480,60 515,250 85,260" fill="#d1fae5" stroke="#059669" stroke-width="5" stroke-dasharray="10 6"/>
             <rect x="108" y="58" width="24" height="24" rx="4" fill="#0f172a"/>
@@ -868,35 +1061,77 @@
             <text x="85" y="294" text-anchor="middle" fill="#065f46" font-size="12" font-weight="700" font-family="Inter, sans-serif">SW Pillar ✓</text>
             <text x="300" y="162" text-anchor="middle" fill="#0f172a" font-size="18" font-weight="800" font-family="Inter, sans-serif">267 Sq. Yds Verified</text>
             <text x="300" y="185" text-anchor="middle" fill="#047857" font-size="12" font-weight="600" font-family="Inter, sans-serif">No Encroachment Along All 4 Sides</text>
-            <rect x="16" y="16" width="205" height="28" rx="8" fill="rgba(15,23,42,0.8)"/>
+            <rect x="16" y="16" width="215" height="28" rx="8" fill="rgba(15,23,42,0.85)"/>
             <text x="28" y="34" fill="#f8fafc" font-size="11" font-weight="600" font-family="Inter, sans-serif">18 Oct 2026 · Boundary Map</text>
           </svg>`
       },
-      surroundings: {
-        tag: "Area Development Update",
-        title: "New Neighboring Constructions & Streetlights",
-        notes: "Two residential villas have started construction ~150m east of your plot. Electricity poles are now installed along the main approach road.",
+      video: {
+        headerTitle: "Open Plot #42 · 360° Walkthrough Video",
+        headerSub: "Unedited Site Recording with Timestamp Watermark",
+        badge: "Video Archived",
+        tag: "Walkthrough Video",
+        title: "2 Min 14 Sec Perimeter Walkthrough",
+        notes: "Covers approach road entry, all four corners, adjacent constructions, and overhead powerline clearance in one continuous, unedited clip uploaded to your private cloud folder.",
         time: "18 Oct 2026, 10:56 AM IST",
-        svg: `
-          <svg viewBox="0 0 600 320" class="w-full h-auto block" role="img" aria-label="Sample surrounding development illustration">
-            <rect width="600" height="210" fill="#e0f2fe"/>
-            <rect y="210" width="600" height="110" fill="#bbf7d0"/>
-            <!-- Neighbor Buildings -->
-            <rect x="75" y="115" width="90" height="95" rx="6" fill="#334155"/>
-            <rect x="92" y="135" width="18" height="18" fill="#bae6fd"/>
-            <rect x="130" y="135" width="18" height="18" fill="#bae6fd"/>
-            <rect x="425" y="100" width="110" height="110" rx="6" fill="#1e293b"/>
-            <rect x="445" y="122" width="22" height="20" fill="#fde68a"/>
-            <rect x="490" y="122" width="22" height="20" fill="#fde68a"/>
-            <!-- Highlighted Your Plot -->
-            <rect x="215" y="218" width="170" height="62" rx="8" fill="#34d399" stroke="#047857" stroke-width="3"/>
-            <text x="300" y="253" text-anchor="middle" fill="#064e3b" font-size="13" font-weight="800" font-family="Inter, sans-serif">YOUR PLOT #42</text>
-            <!-- Streetlight -->
-            <rect x="398" y="145" width="5" height="65" fill="#475569"/>
-            <circle cx="400" cy="142" r="7" fill="#fbbf24"/>
-            <rect x="16" y="16" width="225" height="28" rx="8" fill="rgba(15,23,42,0.8)"/>
-            <text x="28" y="34" fill="#f8fafc" font-size="11" font-weight="600" font-family="Inter, sans-serif">18 Oct 2026 · Surroundings</text>
-          </svg>`
+        ref: "File: Plot42_Oct2026_1080p.mp4 (64 MB)",
+        extra: "Viewable and downloadable on mobile or desktop.",
+        html: `
+          <div class="relative bg-slate-900 text-white aspect-[16/9] flex flex-col items-center justify-center p-6">
+            <div class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-black/70 text-[11px] font-semibold">REC ● 18 Oct 2026 · 1080p</div>
+            <div class="absolute top-3 right-3 px-3 py-1 rounded-lg bg-emerald-600/90 text-[11px] font-semibold">02:14</div>
+            <div class="w-16 h-16 rounded-full bg-emerald-500/90 flex items-center justify-center shadow-lg">
+              <svg class="w-7 h-7 text-white ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+            <p class="mt-4 text-sm font-bold">Sample 360° Site Walkthrough Preview</p>
+            <p class="text-xs text-slate-400 mt-1">Real client videos are stored securely in your private folder</p>
+            <div class="absolute bottom-3 left-4 right-4 h-1.5 bg-slate-700 rounded-full overflow-hidden">
+              <div class="w-2/5 h-full bg-emerald-400 rounded-full"></div>
+            </div>
+          </div>`
+      },
+      ledger: {
+        headerTitle: "Flat #304 · Greenview Residency (Demo)",
+        headerSub: "Tenant: Vikram N. · Lease Valid till Aug 2027",
+        badge: "Rent Received",
+        tag: "Rental Ledger Summary",
+        title: "Monthly Rent & Maintenance Record",
+        notes: "Clean summary showing monthly rent receipt status, society maintenance dues, and logged repair bills—ideal for NRIs managing rentals remotely.",
+        time: "Updated: Oct 2026",
+        ref: "Security Deposit Held: ₹56,000",
+        extra: "Zero pending dues for current quarter.",
+        html: `
+          <div class="bg-white p-4 sm:p-5">
+            <table class="w-full text-left text-xs sm:text-sm">
+              <thead>
+                <tr class="border-b border-slate-200 text-slate-500">
+                  <th class="pb-2.5 font-semibold">Month</th>
+                  <th class="pb-2.5 font-semibold">Rent</th>
+                  <th class="pb-2.5 font-semibold">Maintenance</th>
+                  <th class="pb-2.5 font-semibold text-right">Status</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr>
+                  <td class="py-3 font-medium text-navy-900">Oct 2026</td>
+                  <td class="py-3 text-slate-700">₹28,000</td>
+                  <td class="py-3 text-slate-700">₹3,200 (Paid)</td>
+                  <td class="py-3 text-right"><span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-semibold">Rent Received</span></td>
+                </tr>
+                <tr>
+                  <td class="py-3 font-medium text-navy-900">Sep 2026</td>
+                  <td class="py-3 text-slate-700">₹28,000</td>
+                  <td class="py-3 text-slate-700">₹3,200 (Paid)</td>
+                  <td class="py-3 text-right"><span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-semibold">Rent Received</span></td>
+                </tr>
+                <tr>
+                  <td class="py-3 font-medium text-navy-900">Aug 2026</td>
+                  <td class="py-3 text-slate-700">₹28,000</td>
+                  <td class="py-3 text-slate-700">₹1,500 (Plumbing)</td>
+                  <td class="py-3 text-right"><span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-semibold">Rent Received</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>`
       }
     };
 
@@ -905,16 +1140,26 @@
     const galleryTitle = document.getElementById("gallery-title");
     const galleryNotes = document.getElementById("gallery-notes");
     const galleryTime = document.getElementById("gallery-time");
+    const galleryRef = document.getElementById("gallery-ref");
+    const galleryNoteExtra = document.getElementById("gallery-note-extra");
+    const reportHeaderTitle = document.getElementById("report-header-title");
+    const reportHeaderSub = document.getElementById("report-header-sub");
+    const reportStatusBadge = document.getElementById("report-status-badge");
     const galleryButtons = document.querySelectorAll(".gallery-tab");
 
     function renderGallery(key) {
       const item = galleryData[key];
       if (!item) return;
-      galleryVisual.innerHTML = item.svg;
+      galleryVisual.innerHTML = item.html;
       galleryTag.textContent = item.tag;
       galleryTitle.textContent = item.title;
       galleryNotes.textContent = item.notes;
       galleryTime.textContent = item.time;
+      galleryRef.textContent = item.ref;
+      galleryNoteExtra.textContent = item.extra;
+      reportHeaderTitle.textContent = item.headerTitle;
+      reportHeaderSub.textContent = item.headerSub;
+      reportStatusBadge.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400"></span>${item.badge}`;
 
       galleryButtons.forEach(btn => {
         const active = btn.dataset.gallery === key;
@@ -925,10 +1170,8 @@
       });
     }
 
-    galleryButtons.forEach(btn => {
-      btn.addEventListener("click", () => renderGallery(btn.dataset.gallery));
-    });
-    renderGallery("front");
+    galleryButtons.forEach(btn => btn.addEventListener("click", () => renderGallery(btn.dataset.gallery)));
+    renderGallery("overview");
 
     /**
      * 5. Interactive FAQ Accordion
@@ -938,7 +1181,6 @@
         const content = btn.nextElementSibling;
         const icon = btn.querySelector(".faq-icon");
         const isExpanded = btn.getAttribute("aria-expanded") === "true";
-
         btn.setAttribute("aria-expanded", String(!isExpanded));
         content.classList.toggle("hidden", isExpanded);
         icon.classList.toggle("rotate-180", !isExpanded);
@@ -946,10 +1188,85 @@
     });
 
     /**
-     * 6. Client-Side Enquiry Form Validation + Pre-Filled WhatsApp Launch
+     * 6. Floating WhatsApp Quick-Chat Popup Toggle
+     */
+    const waFloatBtn = document.getElementById("waFloatBtn");
+    const waQuickMenu = document.getElementById("waQuickMenu");
+    const closeWaMenu = document.getElementById("closeWaMenu");
+
+    function toggleWaMenu(forceState) {
+      const shouldShow = typeof forceState === "boolean" ? forceState : waQuickMenu.classList.contains("hidden");
+      waQuickMenu.classList.toggle("hidden", !shouldShow);
+      waFloatBtn.setAttribute("aria-expanded", String(shouldShow));
+    }
+
+    waFloatBtn.addEventListener("click", () => toggleWaMenu());
+    closeWaMenu.addEventListener("click", () => toggleWaMenu(false));
+
+    /**
+     * 7. Validated Enquiry Form + Live WhatsApp Message Preview + Copy Fallback
      */
     const enquiryForm = document.getElementById("enquiryForm");
+    const waMessagePreview = document.getElementById("waMessagePreview");
+    const copyPreviewBtn = document.getElementById("copyPreviewBtn");
+    const copyStatus = document.getElementById("copyStatus");
     const formFeedback = document.getElementById("formFeedback");
+
+    function buildStructuredMessage() {
+      const fullName = document.getElementById("fullName").value.trim() || "[Your Name]";
+      const phone = document.getElementById("phone").value.trim() || "[Your Phone/WhatsApp]";
+      const email = document.getElementById("email").value.trim() || "[Your Email]";
+      const propertyType = document.getElementById("propertyType").value || "[Property Type]";
+      const cityArea = document.getElementById("cityArea").value.trim() || "[City / Area]";
+      const currentLocation = document.getElementById("currentLocation").value || "NRI Abroad";
+      const notes = document.getElementById("message").value.trim();
+
+      const lines = [
+        `Hello ${SITE_CONFIG.brandName}, I would like to enquire about property monitoring:`,
+        ``,
+        `• Name: ${fullName}`,
+        `• Phone/WhatsApp: ${phone}`,
+        `• Email: ${email}`,
+        `• Property Type: ${propertyType}`,
+        `• Property Location: ${cityArea}`,
+        `• Current Location: ${currentLocation}`
+      ];
+
+      if (notes) {
+        lines.push(`• Notes: ${notes}`);
+      }
+      return lines.join("\n");
+    }
+
+    function updatePreview() {
+      waMessagePreview.textContent = buildStructuredMessage();
+    }
+
+    enquiryForm.querySelectorAll("input, select, textarea").forEach(field => {
+      field.addEventListener("input", updatePreview);
+      field.addEventListener("change", updatePreview);
+    });
+    updatePreview();
+
+    // Copy Message fallback (uses execCommand for wide browser compatibility)
+    copyPreviewBtn.addEventListener("click", () => {
+      const text = waMessagePreview.textContent;
+      const tempArea = document.createElement("textarea");
+      tempArea.value = text;
+      tempArea.setAttribute("readonly", "");
+      tempArea.style.position = "absolute";
+      tempArea.style.left = "-9999px";
+      document.body.appendChild(tempArea);
+      tempArea.select();
+      try {
+        document.execCommand("copy");
+        copyStatus.classList.remove("hidden");
+        setTimeout(() => copyStatus.classList.add("hidden"), 2500);
+      } catch (err) {
+        showFeedback("Could not copy automatically. Please select and copy the text manually.", "error");
+      }
+      document.body.removeChild(tempArea);
+    });
 
     function showFeedback(message, type) {
       formFeedback.textContent = message;
@@ -966,14 +1283,13 @@
       e.preventDefault();
 
       const fullName = document.getElementById("fullName").value.trim();
-      const email = document.getElementById("email").value.trim();
       const phone = document.getElementById("phone").value.trim();
+      const email = document.getElementById("email").value.trim();
       const propertyType = document.getElementById("propertyType").value;
       const cityArea = document.getElementById("cityArea").value.trim();
-      const message = document.getElementById("message").value.trim();
 
-      if (!fullName || !email || !phone || !propertyType || !cityArea) {
-        showFeedback("Please fill in all required fields (*) before submitting.", "error");
+      if (!fullName || !phone || !email || !propertyType || !cityArea) {
+        showFeedback("Please fill in all required fields (*) before sending.", "error");
         return;
       }
 
@@ -983,18 +1299,9 @@
         return;
       }
 
-      const waText = [
-        `Hello ${SITE_CONFIG.brandName},`,
-        `Name: ${fullName}`,
-        `Email: ${email}`,
-        `Phone: ${phone}`,
-        `Property Type: ${propertyType}`,
-        `Location: ${cityArea}`,
-        message ? `Message: ${message}` : ""
-      ].filter(Boolean).join("\n");
-
-      const waUrl = `https://wa.me/${SITE_CONFIG.whatsappNumber}?text=${encodeURIComponent(waText)}`;
-      showFeedback("Thank you! Opening WhatsApp with your pre-filled enquiry details...", "success");
+      const message = buildStructuredMessage();
+      const waUrl = buildWhatsAppUrl(message);
+      showFeedback("Opening WhatsApp with your structured enquiry! You can also copy the message from the preview card.", "success");
       window.open(waUrl, "_blank", "noopener,noreferrer");
     });
   </script>
